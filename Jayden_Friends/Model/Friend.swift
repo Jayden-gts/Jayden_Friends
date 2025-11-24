@@ -7,8 +7,7 @@
 
 import Foundation
 
-struct Friend: Identifiable, Codable {
-    var id: String
+struct Friend: Codable {
     var name: String
     var phoneNumber: String
     var city: String
