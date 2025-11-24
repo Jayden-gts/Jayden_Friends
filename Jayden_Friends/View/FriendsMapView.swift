@@ -1,0 +1,20 @@
+//
+//  FriendsMapView.swift
+//  Jayden_Friends
+//
+//  Created by Jayden Seto on 2025-11-23.
+//
+
+
+import SwiftUI
+import Foundation
+
+struct FriendsMapView: View {
+    var body: some View {
+        Text("FriendsMapView")
+    }
+}
+
+#Preview {
+    FriendsMapView()
+}
