@@ -15,7 +15,6 @@ struct ContentView: View {
     @State private var message: String = ""
     var body: some View {
         VStack {
-            
             Form{
                 Section{
                     TextField("Name", text: $viewModel.friendName)
@@ -30,10 +29,7 @@ struct ContentView: View {
                 .resizable()
                 .scaledToFit()
                 .frame(width: 100, height: 100)
-            Image(systemName: "heart.circle")
-                .resizable()
-                .scaledToFit()
-                .frame(width: 100, height: 100)
+            
             Spacer()
             Button("Add Friend"){
                 if let error = firstValidationError() {
@@ -58,7 +54,6 @@ struct ContentView: View {
             }
         .background(Color(.systemGroupedBackground).ignoresSafeArea())
         .navigationTitle(Text("Add A New Friend!"))
-        
     }
     
     func firstValidationError() -> String? {

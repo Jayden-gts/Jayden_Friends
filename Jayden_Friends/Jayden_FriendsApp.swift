@@ -25,9 +25,7 @@ struct Jayden_FriendsApp: App {
 
   var body: some Scene {
     WindowGroup {
-      NavigationView {
-        ContentView()
-      }
+      MainTabView()
     }
   }
 }

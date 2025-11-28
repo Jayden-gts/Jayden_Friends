@@ -101,11 +101,11 @@ class AddFriendViewModel: ObservableObject {
             db.collection("friends").addDocument(data: friendData) { error in
                 if let error = error {
                     print("Error saving friend to db: \(error.localizedDescription)")
-                    // Throw the error so the outer Task can catch it
+                    
                     continuation.resume(throwing: error)
                 } else {
                     print("Friend successfully added")
-                    // Success: Return Void
+                    
                     continuation.resume(returning: ())
                 }
             }
