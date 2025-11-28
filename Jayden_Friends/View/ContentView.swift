@@ -23,13 +23,13 @@ struct ContentView: View {
                     TextField("Country", text: $viewModel.friendCountry)
                     TextField("Phone number", text: $viewModel.friendPhoneNumber).keyboardType(.phonePad)
                 }
-            }.frame(maxHeight: 300)
+            }
+            .frame(maxHeight: 300)
             
-            Image(systemName: "person.circle")
+            Image(.addGroup)
                 .resizable()
                 .scaledToFit()
                 .frame(width: 100, height: 100)
-            
             Spacer()
             Button("Add Friend"){
                 if let error = firstValidationError() {
